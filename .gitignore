@@ -2,8 +2,8 @@
 /storage/backups/
 /ucms_db/
 
-# Local-only Claude Code settings
-.claude/settings.local.json
+# Claude Code local tooling config (machine-specific, not part of the app)
+.claude/
 
 # OS / editor cruft
 Thumbs.db
