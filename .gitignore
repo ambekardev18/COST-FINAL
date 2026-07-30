@@ -1,0 +1,10 @@
+# Database backups and raw data files — contain real data, never commit
+/storage/backups/
+/ucms_db/
+
+# Local-only Claude Code settings
+.claude/settings.local.json
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
